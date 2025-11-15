@@ -27,6 +27,7 @@ return {
 						"Trouble",
 						"nvim-tree",
 						"terminal",
+						"alpha",
 					},
 				},
 			})
