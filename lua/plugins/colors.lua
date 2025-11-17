@@ -1,11 +1,15 @@
-return { 
-  {
-    "baliestri/aura-theme",
-    lazy = false,
-    priority = 1000,
-    config = function(plugin)
-      vim.opt.rtp:append(plugin.dir .. "/packages/neovim")
-      vim.cmd([[colorscheme aura-dark]])
-    end
-  }
+return {
+	{
+		"scottmckendry/cyberdream.nvim",
+		lazy = false,
+		priority = 1000,
+		config = function()
+			require("cyberdream").setup({
+				transparent = true,
+				-- Puedes ajustar más opciones como glow/neón si lo soporta
+				glow = true,
+			})
+			vim.cmd("colorscheme cyberdream")
+		end,
+	},
 }

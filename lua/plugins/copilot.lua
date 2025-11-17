@@ -6,7 +6,7 @@ return {
 			vim.g.copilot_no_tab_map = true
 
 			-- 2) Aceptar sugerencia con Ctrl+L en modo Insert
-			vim.api.nvim_set_keymap("i", "<C-l>", 'copilot#Accept("<CR>")', {
+			vim.api.nvim_set_keymap("i", "<Tab>", 'copilot#Accept("<CR>")', {
 				silent = true,
 				expr = true,
 				replace_keycodes = false,
